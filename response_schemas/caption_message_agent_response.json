@@ -1,0 +1,28 @@
+{
+  "agent_name": "Caption & Message Agent",
+  "agent_id": "69995d0c746ef9435cac7dc3",
+  "description": "Generates personalized slide captions, love messages, and occasion-appropriate text based on the recipient's name, occasion type, and relationship context provided by the creator",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "captions": [
+      {
+        "slide_number": "number",
+        "caption": "string"
+      }
+    ],
+    "closing_message": "string",
+    "opening_message": "string"
+  },
+  "example_response": {
+    "captions": [
+      {
+        "slide_number": 0,
+        "caption": "sample string"
+      }
+    ],
+    "closing_message": "sample string",
+    "opening_message": "sample string"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "caption_message_agent": {
+      "agent_id": "69995d0c746ef9435cac7dc3",
+      "name": "Caption & Message Agent",
+      "type": "single"
+    }
+  }
+}
